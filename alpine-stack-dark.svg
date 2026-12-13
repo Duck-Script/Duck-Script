@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+  <title id="title">Stack</title>
+  <desc id="desc">.NET Backend: C#, ASP.NET Core Web API, EF Core, SQL Server. Applied AI and Automation: Python, n8n, REST APIs, Postman, Gemini API. Additional experience: Node.js, Strapi, Blazor WebAssembly, JavaScript. Currently learning: FastAPI, Pydantic, pytest, TypeScript, React. Development workflow: Git, Codex and Claude Code for debugging and code review.</desc>
+  <defs><clipPath id="cardclip"><rect x="0.5" y="0.5" width="1199" height="367" rx="14"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="1199" height="367" rx="14" fill="#161b22" stroke="#30363d"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <g clip-path="url(#cardclip)" opacity="1.0"><path d="M1 367 L1 342 L96 328 L180 338 L288 316 L372 334 L480 324 L600 340 L744 310 L840 332 L960 320 L1080 338 L1199 328 L1199 367 Z" fill="#21262d"/></g>
+    <rect x="48" y="40" width="5" height="30" rx="2.5" fill="#58a6ff"/>
+    <text x="68" y="64" font-size="27" font-weight="700" fill="#e6edf3">.NET Backend</text>
+    <text x="68" y="102" font-size="19" fill="#8b949e">C# · ASP.NET Core Web API · EF Core · SQL Server</text>
+    <line x1="600" y1="38" x2="600" y2="112" stroke="#30363d"/>
+    <rect x="636" y="40" width="5" height="30" rx="2.5" fill="#2dd4bf"/>
+    <text x="656" y="64" font-size="27" font-weight="700" fill="#e6edf3">Applied AI &amp; Automation</text>
+    <text x="656" y="102" font-size="19" fill="#8b949e">Python · n8n · REST APIs · Postman · Gemini API</text>
+    <line x1="48" y1="140" x2="1152" y2="140" stroke="#30363d"/>
+    <text x="48" y="178" font-size="17"><tspan font-weight="700" fill="#e6edf3">Additional experience</tspan><tspan fill="#30363d" dx="16">│</tspan><tspan fill="#8b949e" dx="16">Node.js · Strapi · Blazor WebAssembly · JavaScript</tspan></text>
+    <line x1="48" y1="202" x2="1152" y2="202" stroke="#30363d"/>
+    <text x="48" y="238" font-size="17"><tspan font-style="italic" fill="#e6edf3">Currently learning:</tspan><tspan fill="#8b949e" dx="10">FastAPI · Pydantic · pytest · TypeScript · React</tspan></text>
+    <line x1="48" y1="262" x2="1152" y2="262" stroke="#30363d"/>
+    <text x="48" y="298" font-size="17"><tspan font-weight="700" fill="#e6edf3">Development workflow</tspan><tspan fill="#30363d" dx="16">│</tspan><tspan fill="#8b949e" dx="16">Git · Codex &amp; Claude Code for debugging and code review.</tspan></text>
+  </g>
+</svg>
